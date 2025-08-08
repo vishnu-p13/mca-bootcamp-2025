@@ -1,0 +1,73 @@
+
+.demo{
+    
+    border-style: solid;
+    border-right: 30%;
+    margin-right: 34%;
+    margin-left: 34%;
+    margin-top: 5%;
+}
+.sales::before{
+    content: "SALES";
+  position: absolute;
+  top: 75px;
+  left: 33%;
+  color: white;
+  background-color: red;
+  padding: 10px;
+}
+h1{
+    background-color: aqua;
+    text-shadow: none;
+}
+.contain{
+     display: flex;             
+      justify-content: left;   
+      gap: 10px;                 
+      margin-top: 5px;  
+}
+.colorbox2
+{
+    width: 20px;
+    height: 20px;
+    background-color :aqua   
+
+}
+.colorbox3
+{
+    width: 20px;
+    height: 20px;
+    background-color :skyblue  
+
+}
+.colorbox4
+{
+    width: 20px;
+    height: 20px;
+    background-color :beige  
+
+}
+.colorbox5
+{
+    width: 20px;
+    height: 20px;
+    background-color :rgb(119, 0, 255)  
+
+}
+.colorbox6
+{
+    width: 20px;
+    height: 20px;
+    background-color :rgb(255, 94, 0)  
+
+}
+.pd{
+    height: 50px;
+    text-align: center;
+    background-color: black;
+    color:white;  
+}
+.pd:hover{
+    color: black;
+    background-color:white;
+}

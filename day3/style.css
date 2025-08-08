@@ -1,0 +1,49 @@
+body{
+    position: relative;
+}
+.de{ 
+  border-top: 10px;
+  border-top-style: solid;
+  border-top-color: rgb(255, 0, 106);
+border-bottom: 10px;
+border-bottom-style: solid;
+border-bottom-color: rgb(255, 0, 106);
+    margin-right: 30%;
+    margin-left: 25%;
+    margin-top: 5%;
+    margin-bottom: 5%;
+    padding-left: 5%;
+    background-color: lightblue
+}
+h1{
+    text-align: center;
+}
+.img1{
+    image-resolution: 100%;
+    font-family:  sans-serif;
+    font-size: 30px;
+    color: rgb(153, 21, 21);
+}
+.img2{
+    image-resolution: 100%;
+    font-family:  sans-serif;
+    font-size: 30px;
+    color: brown;
+}
+.img3{
+    image-resolution: 100%;
+    font-family:  sans-serif;
+    font-size: 30px;
+    color: brown;
+}
+p{
+    font-size: 25px;
+    margin-top: -1%;
+
+}
+button{
+    background-color: aqua;
+    margin-left: 95%;
+    bottom: 50px;
+    position: fixed;
+}

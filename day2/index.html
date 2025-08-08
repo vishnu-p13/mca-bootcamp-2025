@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <h1>forms and tables</h1>
+    <hr>
+</head>
+<body>
+   <form action="success.html" method="get"> 
+     <label for="name">NAME                :</label>
+    <input type="text" name="name" id="name"><br><br>
+    <label for="pass">PASSWORD            :</label>
+    <input type="password" name="password" ><br><br>
+    <label for="email">EMAIL              :</label>
+    <input type="email" name="email" id="email"><br><br>
+    <fieldset>
+        <legend>GENDER :</legend>
+         <input type="radio" name="gender" value="male">MALE
+    <input type="radio" name="gender" value="female">FEMALE 
+    </fieldset><br><br>
+    <button type="submit">SUBMIT</button>    
+   </form>
+    <hr>
+    <h1>tables and structures</h1>
+         <table border="2">
+      <caption>
+        Test
+      </caption>
+      <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>class</th>
+      </tr>
+      <tr>
+        <td rowspan="2">Kumar</td>
+        <td>Kumar@gmail.com</td>
+      </tr>
+      <tr>
+        <td>Kumar@gmail.com</td>
+      </tr>
+      <tr>
+        <td colspan="3">Kumar</td>
+      </tr>
+    </table>
+</body>
+</html>
